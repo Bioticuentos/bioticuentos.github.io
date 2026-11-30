@@ -1,0 +1,22 @@
+:root{--tinta:#16343c;--suave:#4a6870;--azul:#1f5f7a;--agua:#3fa9a0;--fondo:#f4faf9;--linea:#d6e7e5}
+*{box-sizing:border-box}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--tinta);background:#fff;line-height:1.55}
+header{background:var(--fondo);border-bottom:3px solid var(--agua);padding:14px 18px}
+header a{color:var(--azul);text-decoration:none;font-family:Verdana,sans-serif;font-size:.85rem}
+main{max-width:720px;margin:0 auto;padding:18px}
+.coleccion{font-family:Verdana,sans-serif;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;color:var(--agua);margin:0}
+h1{font-size:1.9rem;margin:.2em 0 .1em;color:var(--azul)}
+.cientifico{font-style:italic;font-size:1.15rem;margin:0 0 1em;color:var(--suave)}
+figure{margin:0 0 1.2em}
+figure img{width:100%;height:auto;display:block;background:#fff}
+figcaption{font-family:Verdana,sans-serif;font-size:.75rem;color:var(--suave);margin-top:.3em}
+h2{font-size:1.2rem;color:var(--azul);border-bottom:1px solid var(--linea);padding-bottom:.2em;margin-top:1.6em}
+dl{margin:0}
+dt{font-family:Verdana,sans-serif;font-weight:bold;font-size:.85rem;color:var(--azul);margin-top:.8em}
+dd{margin:.15em 0 0}
+.fuentes{font-size:.85rem}
+.fuentes li{margin-bottom:.5em}
+.creditos{font-size:.8rem;color:var(--suave)}
+footer{text-align:center;font-family:Verdana,sans-serif;font-size:.8rem;color:var(--suave);padding:20px;border-top:1px solid var(--linea);margin-top:30px}
+.lista a{color:var(--azul)}
+figure img{max-height:70vh;object-fit:contain}
