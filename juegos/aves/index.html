@@ -69,7 +69,7 @@ main{max-width:1180px;margin:auto;padding:16px}
 <section id="mem">
 <div class="bar">
 <label>Parejas <select id="m-n"><option>6</option><option selected>8</option><option>10</option><option>12</option><option>15</option></select></label>
-<label>Modo <select id="m-mode"><option value="nm" selected>Ave y nombre</option><option value="ii">Ave y ave</option><option value="sc">Ave y nombre científico</option></select></label>
+<label>Modo <select id="m-mode"><option value="nm" selected>Ave y nombre común</option><option value="ii">Ave y ave</option><option value="sc">Ave y nombre científico</option></select></label>
 <label>Libros <select id="m-col" class="col"></select></label>
 <label>Jugadores <select id="m-p"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
 <button class="main" id="m-go">Nuevo juego</button>
@@ -155,7 +155,7 @@ function newMem(){
 function face(cd){const b=by[cd.c];
   if(cd.k=='pic')return`<img src="${b.i}" alt="Ave" style="height:100%">`;
   if(cd.k=='img')return`<img src="${b.i}" alt="${esc(b.n)}"><div class="nm">${esc(b.n)}</div>`;
-  if(cd.k=='nm')return`<div class="txt"><div class="nm">${esc(b.n)}</div><div class="sc">${esc(b.s)}</div></div>`;
+  if(cd.k=='nm')return`<div class="txt"><div class="nm">${esc(b.n)}</div></div>`;
   return`<div class="txt"><div class="nm" style="font-style:italic">${esc(b.s)}</div></div>`}
 function drawMem(){
   const m=S.m;if(!m)return;
